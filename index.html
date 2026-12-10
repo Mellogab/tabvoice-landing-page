@@ -140,8 +140,8 @@
         </div>
         <span class="font-bold text-lg tracking-tight text-white">TabVoice</span>
       </a>
-      <a href="#waitlist" class="hidden sm:inline-flex px-5 py-2.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-sm font-medium text-white transition-all hover:border-white/20">
-        Get early access
+      <a href="https://chromewebstore.google.com/detail/tabvoice/bgembgadkngpnkheenhmneekmpdhkfam" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex px-5 py-2.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-sm font-medium text-white transition-all hover:border-white/20">
+        Add to Chrome
       </a>
     </div>
   </nav>
@@ -162,7 +162,7 @@
           <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
           <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
         </span>
-        100% local AI — your audio never leaves your machine
+        100% local — audio and transcripts stay on your device
       </div>
 
       <!-- Headline -->
@@ -174,14 +174,14 @@
       <!-- Subtitle -->
       <p class="animate-slide-up delay-200 text-lg sm:text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
         TabVoice transcribes browser audio in real time — entirely inside Chrome.
-        No cloud. No uploads. No privacy policy for your voice.
+        Audio and transcripts stay on your device. No cloud. No uploads. Free.
       </p>
 
       <!-- CTAs -->
       <div class="animate-slide-up delay-300 flex flex-col sm:flex-row items-center justify-center gap-4 mb-20">
-        <a href="#waitlist" class="group px-8 py-4 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white font-semibold text-lg shadow-xl shadow-indigo-500/25 hover:shadow-indigo-500/40 hover:scale-[1.02] active:scale-[0.98] transition-all">
-          Join the waitlist
-          <i data-lucide="arrow-right" class="inline-block w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform"></i>
+        <a href="https://chromewebstore.google.com/detail/tabvoice/bgembgadkngpnkheenhmneekmpdhkfam" target="_blank" rel="noopener noreferrer" class="group inline-flex items-center px-8 py-4 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white font-semibold text-lg shadow-xl shadow-indigo-500/25 hover:shadow-indigo-500/40 hover:scale-[1.02] active:scale-[0.98] transition-all">
+          Add to Chrome
+          <i data-lucide="external-link" class="w-5 h-5 ml-2 group-hover:translate-x-0.5 transition-transform"></i>
         </a>
         <a href="#features" class="px-8 py-4 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 font-medium text-lg transition-all">
           See how it works
@@ -258,7 +258,7 @@
           Everything runs<br><span class="gradient-text">inside your browser</span>
         </h2>
         <p class="text-lg text-slate-400 max-w-2xl mx-auto">
-          No cloud APIs. No subscriptions to external services. Just your browser and a state-of-the-art local Whisper model.
+          No cloud APIs. No account. Just your browser and a state-of-the-art local Whisper model.
         </p>
       </div>
 
@@ -284,7 +284,7 @@
             <i data-lucide="shield-check" class="w-6 h-6 text-indigo-400"></i>
           </div>
           <h3 class="text-xl font-bold text-white mb-3">GDPR by Design</h3>
-          <p class="text-slate-400 leading-relaxed">Your data never leaves your machine. No DPA to sign, no third-country transfer to worry about. Compliance without the paperwork.</p>
+          <p class="text-slate-400 leading-relaxed">Audio and transcripts stay on your device. No uploads, no third-party processing, and nothing for a vendor to store.</p>
         </div>
 
         <div class="group glass rounded-2xl p-8 hover:bg-white/[0.06] transition-all duration-300 hover:-translate-y-1 glow">
@@ -432,49 +432,29 @@
     </div>
   </section>
 
-  <!-- Waitlist -->
-  <section id="waitlist" class="relative py-32 noise-overlay">
+  <!-- Install -->
+  <section id="install" class="relative py-32 noise-overlay">
     <div class="absolute inset-0 mesh-gradient"></div>
     <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-indigo-600/10 rounded-full blur-3xl pointer-events-none"></div>
 
     <div class="relative z-10 max-w-2xl mx-auto px-6">
       <div class="glass rounded-3xl p-10 sm:p-14 text-center border border-white/10 glow">
         <div class="w-16 h-16 mx-auto mb-8 rounded-2xl bg-gradient-to-br from-indigo-500/20 to-violet-500/20 flex items-center justify-center">
-          <i data-lucide="bell" class="w-8 h-8 text-indigo-400"></i>
+          <i data-lucide="download" class="w-8 h-8 text-indigo-400"></i>
         </div>
 
         <h2 class="text-3xl sm:text-4xl font-black text-white mb-4 tracking-tight">
-          Get early access
+          Add TabVoice to Chrome
         </h2>
         <p class="text-slate-400 text-lg mb-10 max-w-md mx-auto">
-          TabVoice is in active development. Join the waitlist and be among the first to try it — with free Pro features during the beta period.
+          Free on the Chrome Web Store. Install it and start transcribing in your browser. Audio and transcripts stay on your device.
         </p>
 
-        <form id="waitlistForm" class="max-w-md mx-auto">
-          <div class="flex flex-col sm:flex-row gap-3 mb-4">
-            <input
-              type="email"
-              id="emailInput"
-              name="email"
-              placeholder="you@company.com"
-              required
-              autocomplete="email"
-              class="flex-1 px-5 py-3.5 rounded-xl bg-white/5 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500/50 focus:ring-2 focus:ring-indigo-500/20 transition-all"
-            >
-            <button type="submit" class="px-7 py-3.5 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white font-semibold shadow-lg shadow-indigo-500/25 hover:shadow-indigo-500/40 hover:scale-[1.02] active:scale-[0.98] transition-all whitespace-nowrap">
-              Join waitlist
-            </button>
-          </div>
-          <p class="text-xs text-slate-500">No spam. Unsubscribe anytime. We only email when it's ready.</p>
-        </form>
-
-        <div id="waitlistSuccess" class="hidden py-8">
-          <div class="w-16 h-16 mx-auto mb-6 rounded-full bg-emerald-500/20 flex items-center justify-center">
-            <i data-lucide="check" class="w-8 h-8 text-emerald-400"></i>
-          </div>
-          <h3 class="text-2xl font-bold text-white mb-2">You're on the list!</h3>
-          <p class="text-slate-400">We'll send you an email as soon as TabVoice is available on the Chrome Web Store.</p>
-        </div>
+        <a href="https://chromewebstore.google.com/detail/tabvoice/bgembgadkngpnkheenhmneekmpdhkfam" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-8 py-4 rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 text-white font-semibold text-lg shadow-xl shadow-indigo-500/25 hover:shadow-indigo-500/40 hover:scale-[1.02] active:scale-[0.98] transition-all">
+          Add to Chrome
+          <i data-lucide="external-link" class="w-5 h-5 ml-2"></i>
+        </a>
+        <p class="text-xs text-slate-500 mt-6">Free. No account required.</p>
       </div>
     </div>
   </section>
@@ -494,8 +474,8 @@
       </div>
       <div class="flex items-center gap-6 text-sm text-slate-500">
         <a href="./privacy.html" class="hover:text-white transition-colors">Privacy Policy</a>
-        <a href="./beta-guide.html" class="hover:text-white transition-colors">Beta Guide</a>
-        <a href="https://github.com/mellogabriel/tabvoice" target="_blank" rel="noopener" class="hover:text-white transition-colors">GitHub</a>
+        <a href="./beta-guide.html" class="hover:text-white transition-colors">Guide</a>
+        <a href="https://github.com/Mellogab" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">GitHub</a>
       </div>
       <p class="text-sm text-slate-500">
         © 2026 TabVoice.
@@ -536,21 +516,6 @@
       mixpanelTrackFallback(event, props);
     }
 
-    function safeMixpanelIdentify(email) {
-      if (typeof mixpanel !== 'undefined' && mixpanel.identify) {
-        try { mixpanel.identify(email); return; } catch(e) {}
-      }
-      // Fallback: at least store it locally
-      localStorage.setItem('mixpanel_user_email', email);
-    }
-
-    function safeMixpanelPeopleSet(props) {
-      if (typeof mixpanel !== 'undefined' && mixpanel.people && mixpanel.people.set) {
-        try { mixpanel.people.set(props); return; } catch(e) {}
-      }
-      console.log('[Mixpanel Fallback] People set skipped (no SDK):', props);
-    }
-
     // Initialize Lucide icons
     try {
       if (typeof lucide !== 'undefined') lucide.createIcons();
@@ -584,36 +549,6 @@
       window.addEventListener('scroll', checkScroll, { passive: true });
       checkScroll();
     })();
-
-    // Waitlist form
-    document.getElementById('waitlistForm').addEventListener('submit', function(e) {
-      e.preventDefault();
-      var email = document.getElementById('emailInput').value.trim();
-      if (!email) {
-        console.warn('[Waitlist] Email is empty');
-        return;
-      }
-
-      console.log('[Waitlist] Submitting for:', email);
-
-      safeMixpanelTrack('Waitlist Submitted', {
-        page: 'landing',
-        email_domain: email.split('@')[1]
-      });
-      console.log('[Mixpanel] Waitlist Submitted tracked');
-
-      safeMixpanelIdentify(email);
-      safeMixpanelPeopleSet({
-        '$email': email,
-        'waitlist_date': new Date().toISOString(),
-        'source': 'landing_page'
-      });
-      console.log('[Mixpanel] People profile set');
-
-      document.getElementById('waitlistForm').classList.add('hidden');
-      document.getElementById('waitlistSuccess').classList.remove('hidden');
-      console.log('[Waitlist] Success state shown');
-    });
   </script>
 </body>
 </html>
